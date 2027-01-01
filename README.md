@@ -12,9 +12,9 @@
 
 ## 开源版（GitHub）vs 商业版（Skill Pay Pro）
 
-本工作流采用 **Open-Core（开源核心 + 托管 Pro 引擎）** 模式，付费卡点设在 **第 3 步（样页确认）与第 4 步（全课批量生产）之间**——你可以免费用自己的真实课程跑出 5 页可点击运行的交互样页，满意后再解锁全课交付与现场授课商业套件。
+本工作流采用 **Open-Core（开源核心 + Pro 完整版）** 模式，付费卡点设在 **第 3 步（样页确认）与第 4 步（全课批量生产）之间**——你可以免费用自己的真实课程跑出 5 页可点击运行的交互样页，满意后再解锁全课交付与现场授课商业套件。
 
-| 阶段 / 能力模块 | GitHub 开源版（免费） | Skill Pay Pro 订阅版（托管加密） |
+| 阶段 / 能力模块 | GitHub 开源版（免费） | Skill Pay Pro 完整版（买断） |
 | :--- | :---: | :---: |
 | **Step 1**：原始资料解析、内容与媒体盘点（含 `content_audit.py`） | 完整开放 | 完整开放 |
 | **Step 2**：视觉风格、版式规划与执行排期 | 完整开放 | 完整开放 + 行业主题皮肤库 |
@@ -44,7 +44,7 @@ templates/engine-lite/index.html
 
 ```bash
 # 示例：克隆到本地项目 skills 目录
-git clone https://github.com/<your-org>/courseware-craft-workflow.git .agent/skills/courseware-craft
+git clone https://github.com/lifengyi0714/courseware-craft-workflow.git .agent/skills/courseware-craft
 ```
 
 启动对话后，提供你的课程资料文件夹路径与基本信息（课程名称、授课对象、课程时长、设计倾向），AI 将严格按 Step 1 → Step 2 → Step 3 逐步推进。
@@ -76,8 +76,8 @@ python3 scripts/content_audit.py ./your_course_materials --out ./manifest.json
 
 ## 升级至 Skill Pay Pro
 
-当你完成 Step 3 的 5 页样页验收、准备批量生成整门课程并解锁现场授课商业底座时，请参阅 [`pro-bridge/skillpay-upgrade.md`](pro-bridge/skillpay-upgrade.md) 完成 Skill Pay 订阅接入。
+当你完成 Step 3 的 5 页样页验收、准备批量生成整门课程并解锁现场授课商业底座时，请参阅 [`pro-bridge/skillpay-upgrade.md`](pro-bridge/skillpay-upgrade.md) 获取 Skill Pay Pro 完整版。
 
 ## License
 
-开源部分（`github-public/`）采用 [MIT License](LICENSE)。商业 Pro 引擎与自动化质检套件由 Skill Pay 托管授权分发。
+开源部分（`github-public/`）采用 [MIT License](LICENSE)。商业 Pro 引擎与自动化质检套件通过 Skill Pay 买断分发。
