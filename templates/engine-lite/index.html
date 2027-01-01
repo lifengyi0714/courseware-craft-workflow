@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML 交互课件 · 开源样页演示（Lite Engine）</title>
+  <link rel="stylesheet" href="./engine-lite.css" />
+</head>
+<body>
+  <div id="viewport">
+    <main id="stage" aria-live="polite">
+      <header id="slide-header" class="slide-header hidden">
+        <span id="chapter-label" class="chapter-label"></span>
+        <span id="page-indicator" class="page-indicator"></span>
+      </header>
+      <section id="slide-body" class="slide-body"></section>
+      <footer id="lite-controls" class="lite-controls">
+        <button id="btn-prev" type="button" title="上一页 (←)">← 上一步</button>
+        <button id="btn-next" type="button" title="下一页 (→ / 空格)">下一步 →</button>
+        <button id="btn-fullscreen" type="button" title="全屏 (F)">全屏 F</button>
+        <button id="btn-blackout" type="button" title="黑屏 (B / .)">黑屏 B</button>
+      </footer>
+    </main>
+  </div>
+
+  <!-- 浮层放大容器 -->
+  <div id="zoom-overlay" class="overlay hidden" role="dialog" aria-modal="true">
+    <div id="zoom-content" class="zoom-content"></div>
+    <p class="overlay-hint">点击空白处、按 Esc 或翻页键关闭</p>
+  </div>
+
+  <!-- 黑屏遮罩 -->
+  <div id="blackout-overlay" class="blackout hidden" aria-hidden="true"></div>
+
+  <!-- Pro 功能提示轻弹层 -->
+  <div id="pro-toast" class="pro-toast hidden" role="status"></div>
+
+  <script src="./slides-data.js"></script>
+  <script src="./engine-lite.js"></script>
+</body>
+</html>
